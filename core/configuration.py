@@ -1,8 +1,8 @@
 from pathlib import Path
 import json
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+CONFIG_PATH = BASE_DIR / 'config' / 'settings.json'
 
 def load_settings():
-    # Настройки хранятся рядом с проектом.
-    config_path = Path('config/settings.json')
-    return json.loads(config_path.read_text(encoding='utf-8'))
+    return json.loads(CONFIG_PATH.read_text(encoding='utf-8'))
