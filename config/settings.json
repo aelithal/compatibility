@@ -3,7 +3,7 @@
   "done_label": "Подготовлено",
   "amount_label": "Масса",
   "datasets": {
-    "current": "data/Shipments_Current.csv",
-    "archive": "data/Shipments_Archive.csv"
+    "current": "data/shipments_current.csv",
+    "archive": "data/shipments_archive.csv"
   }
 }
