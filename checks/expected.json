@@ -1,0 +1,18 @@
+{
+  "current": {
+    "rows": 7,
+    "done": 4,
+    "amount": 36.0,
+    "done_label": "Подготовлено",
+    "amount_label": "Масса",
+    "source": "data/shipments_current.csv"
+  },
+  "archive": {
+    "rows": 6,
+    "done": 4,
+    "amount": 21.25,
+    "done_label": "Подготовлено",
+    "amount_label": "Масса",
+    "source": "data/shipments_archive.csv"
+  }
+}
